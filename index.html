@@ -5,131 +5,328 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Cambodia-based education and business solutions company connecting schools with trusted learning resources, digital platforms, assessments, and professional support."
+      content="S4S Group - An integrated commercial group of 5 specialized business units in Cambodia providing educational supply sourcing, international logistics, car rental & fleet mobility, licensed tax advisory, and tour, visa & translation services."
     />
-    <title>S4S CAMBODIA</title>
-    <link rel="preconnect" href="https://images.unsplash.com" />
-    <link rel="stylesheet" href="styles.css?v=11" />
+    <title>S4S GROUP &bull; Global Resources, National Impact &bull; Kingdom of Cambodia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="group.css?v=5.0" />
+    <link rel="icon" type="image/png" href="CompanyLogo.png" />
   </head>
   <body>
-    <div class="loader" id="loader" aria-hidden="true">
-      <div class="loader-mark"></div>
-    </div>
-
-    <header class="site-header">
-      <nav class="navbar" aria-label="Primary navigation">
-        <a class="brand" href="#home" aria-label="S4S CAMBODIA home">
-          <img src="CompanyLogo.png" alt="S4S Cambodia Logo" class="brand-logo" />
-          <span>
-            <strong>S4S CAMBODIA</strong>
-            <small>Global Resources. National Impact.</small>
-          </span>
+    <!-- Main Navigation Header (Core Pages) -->
+    <header class="group-header">
+      <div class="nav-container">
+        <a href="index.html" class="group-brand" aria-label="S4S Group Home">
+          <img src="CompanyLogo.png" alt="S4S Group Emblem" class="logo" width="46" height="46" fetchpriority="high" />
+          <div class="brand-text">
+            <span class="brand-title">S4S GROUP</span>
+            <span class="brand-tagline">Global Resources. National Impact.</span>
+          </div>
         </a>
 
-        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        <!-- Multi-Page Desktop Navigation Menu -->
+        <nav class="group-nav" id="groupNav" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="business-portfolio.html" class="nav-link">Business Portfolio</a>
+          <a href="partners.html" class="nav-link">Partners</a>
+          <a href="compliance.html" class="nav-link">Compliance</a>
+          <a href="content-hub.html" class="nav-link">Content Hub</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
 
-        <div class="nav-menu" id="navMenu">
-          <a href="#home" data-route="home">Home</a>
-          <a href="#about" data-route="about">About Us</a>
-          <div class="nav-dropdown">
-            <a href="#products" data-route="products">Products</a>
-            <div class="mega-menu" aria-label="Product categories">
-              <div>
-                <h3>Books</h3>
-                <a href="#books">Alphabet</a>
-                <a href="#books">Phonics</a>
-                <a href="#books">Course Book</a>
-                <a href="#books">Grammar</a>
-                <a href="#books">Reading</a>
-                <a href="#books">Listening</a>
-                <a href="#books">Writing</a>
-                <a href="#books">Speaking</a>
-                <a href="#books">Readers</a>
-                <a href="#books">Vocabulary</a>
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="groupNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <!-- ================= 1. VISUAL HERO BANNER ================= -->
+      <section class="hero-wrapper" aria-labelledby="hero-heading">
+        <div class="hero-bg-stage">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <h1 id="hero-heading">
+                GLOBAL RESOURCES,
+                <span class="yellow-highlight">NATIONAL IMPACT.</span>
+              </h1>
+              <p class="lead">
+                An integrated commercial ecosystem of <strong>5 specialized business units</strong> in Cambodia providing educational supply sourcing, international logistics, corporate car rental, licensed tax advisory, and tour, visa &amp; translation services.
+              </p>
+              <div class="hero-actions">
+                <a href="business-portfolio.html" class="btn-primary">
+                  <span>Explore Business Portfolio &rarr;</span>
+                </a>
+                <a href="about.html" class="btn-outline">
+                  <span>About S4S Group</span>
+                </a>
               </div>
-              <div>
-                <h3>Tests</h3>
-                <a href="#tests">Placement Tests</a>
-                <a href="#tests">Benchmark Tests</a>
-                <a href="#tests">English Level Testing</a>
-                <a href="#tests">Certification Support</a>
-                <a href="#tests">Mock Exams</a>
-                <a href="#tests">Progress Tests</a>
+            </div>
+
+            <!-- Hero Side 5 Units Matrix -->
+            <div class="hero-card-side">
+              <div class="hero-card-badge">5 Specialized Business Units</div>
+              <h2 class="hero-card-title">Commercial Ecosystem</h2>
+              <p class="hero-card-desc">Connecting global capabilities with Cambodian national growth:</p>
+              <div class="hero-units-list">
+                <a href="business-portfolio.html#unit-educational-sourcing" class="unit-chip featured">
+                  <span class="num">1</span>
+                  <div class="unit-chip-text">
+                    <strong>Educational Supply Sourcing</strong>
+                    <small>S4S Supply Chain Management Co., Ltd.</small>
+                  </div>
+                </a>
+                <a href="business-portfolio.html#unit-logistics" class="unit-chip">
+                  <span class="num">2</span>
+                  <div class="unit-chip-text">
+                    <strong>Logistics &amp; Customs Clearance</strong>
+                    <small>S2 Global Logistics Co., Ltd.</small>
+                  </div>
+                </a>
+                <a href="business-portfolio.html#unit-mobility" class="unit-chip">
+                  <span class="num">3</span>
+                  <div class="unit-chip-text">
+                    <strong>Car Rental &amp; Corporate Fleet</strong>
+                    <small>Akphiwatt Rental Solutions Co., Ltd.</small>
+                  </div>
+                </a>
+                <a href="business-portfolio.html#unit-tax" class="unit-chip">
+                  <span class="num">4</span>
+                  <div class="unit-chip-text">
+                    <strong>Licensed Tax Advisory &amp; E-Filing</strong>
+                    <small>Anukwat Tax Agent Co., Ltd.</small>
+                  </div>
+                </a>
+                <a href="business-portfolio.html#unit-visa" class="unit-chip">
+                  <span class="num">5</span>
+                  <div class="unit-chip-text">
+                    <strong>Tour, Visa &amp; Translation Services</strong>
+                    <small>S4S Visa &amp; Translations Division</small>
+                  </div>
+                </a>
               </div>
             </div>
           </div>
-          <a href="#partners" data-route="partners">Partners</a>
-          <a href="#customers" data-route="customers">Customers</a>
-          <a href="#gallery" data-route="gallery">Gallery</a>
-          <a class="nav-cta" href="#contact" data-route="contact">Contact</a>
         </div>
-      </nav>
-    </header>
 
-    <main id="app" tabindex="-1"></main>
+        <!-- Metrics Ribbon -->
+        <div class="metrics-strip">
+          <div class="metrics-grid">
+            <a href="business-portfolio.html" class="metric-item metric-link" aria-label="Explore 5 Specialized Business Units">
+              <div class="metric-number">5</div>
+              <div class="metric-label">Specialized Business Units</div>
+            </a>
+            <a href="about.html#milestones" class="metric-item metric-link" aria-label="View Inception & Steady Growth Milestones since 2018">
+              <div class="metric-number">2018</div>
+              <div class="metric-label">Inception &amp; Steady Growth</div>
+            </a>
+            <a href="partners.html" class="metric-item metric-link" aria-label="Explore 20+ Global Alliances and Publisher Partners">
+              <div class="metric-number">20+</div>
+              <div class="metric-label">Global Alliances</div>
+            </a>
+            <a href="compliance.html" class="metric-item metric-link" aria-label="Review 100% Cambodian Registered & Compliant Legal Accreditations">
+              <div class="metric-number">100%</div>
+              <div class="metric-label">Cambodian Registered &amp; Compliant</div>
+            </a>
+          </div>
+        </div>
+      </section>
 
-    <footer class="footer">
-      <div class="footer-grid">
-        <div>
-          <a class="brand footer-brand" href="#home">
-            <img src="CompanyLogo.png" alt="S4S Cambodia Logo" class="brand-logo" />
-            <span>
-              <strong>S4S CAMBODIA</strong>
-              <small>Global Resources. National Impact.</small>
-            </span>
-          </a>
-          <p>
-            A Cambodia-based education solutions company supporting schools, institutions, publishers, and partners
-            with reliable products and professional local service.
+      <!-- ================= 2. MULTI-PAGE GATEWAY SECTION ================= -->
+      <section class="section-container" style="background: #ffffff;" aria-labelledby="gateway-heading">
+        <div class="container-group">
+          <div class="section-header-center">
+            <h2 class="section-title" id="gateway-heading">Explore S4S Group Web Pages</h2>
+            <div class="section-divider-gold"></div>
+            <p class="section-sub">
+              Access each dedicated page for complete company information, commercial services, educational resources, global partners, and direct executive channels.
+            </p>
+          </div>
+
+          <div class="pages-gateway-grid">
+            <!-- Page Card 1: About Us -->
+            <a href="about.html" class="page-gateway-card">
+              <div class="page-gateway-media">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80" alt="About S4S Group" width="700" height="394" loading="lazy" />
+                <span class="page-gateway-badge">PAGE 01 &bull; ABOUT US</span>
+              </div>
+              <div class="page-gateway-body">
+                <h3>About S4S Group</h3>
+                <p>Official S4S Group Overview, Vision &amp; Mission, 4 Core Values (Excellence, Impact, Trust, Innovation), executive leadership, and historical milestones.</p>
+                <span class="page-gateway-cta">
+                  <span>Open About Us Page</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Page Card 2: Business Portfolio -->
+            <a href="business-portfolio.html" class="page-gateway-card">
+              <div class="page-gateway-media">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80" alt="Business Portfolio" width="700" height="394" loading="lazy" />
+                <span class="page-gateway-badge">PAGE 02 &bull; BUSINESS PORTFOLIO</span>
+              </div>
+              <div class="page-gateway-body">
+                <h3>Business Portfolio</h3>
+                <p>Detailed portfolios for our 5 Specialized Business Units: S4S Supply Chain Management, S2 Global Logistics, Akphiwatt Rental Solutions, Anukwat Tax Agent, and S4S Visa &amp; Translations.</p>
+                <span class="page-gateway-cta">
+                  <span>Open Business Portfolio</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Page Card 3: Global Partners & Alliances -->
+            <a href="partners.html" class="page-gateway-card">
+              <div class="page-gateway-media">
+                <img src="assets/slides_exported/slide_10.png" alt="S4S Group Global Partners" width="700" height="394" loading="lazy" style="object-fit: cover;" />
+                <span class="page-gateway-badge">PAGE 03 &bull; GLOBAL PARTNERS</span>
+              </div>
+              <div class="page-gateway-body">
+                <h3>Global Partners &amp; Alliances</h3>
+                <p>20+ authorized global educational publishers (Pearson, Cambridge, Macmillan, Oxford, National Geographic) and premier Cambodian school network partnerships.</p>
+                <span class="page-gateway-cta">
+                  <span>Open Partners Page</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Page Card 4: Legal & Compliance -->
+            <a href="compliance.html" class="page-gateway-card">
+              <div class="page-gateway-media">
+                <img src="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=700&q=80" alt="Legal and Compliance" width="700" height="394" loading="lazy" />
+                <span class="page-gateway-badge">PAGE 04 &bull; COMPLIANCE</span>
+              </div>
+              <div class="page-gateway-body">
+                <h3>100% Cambodian Compliance</h3>
+                <p>Official corporate registration credentials with the Ministry of Commerce (MoC), licensed GDT tax agent accreditation, GDCE customs authority, and governance.</p>
+                <span class="page-gateway-cta">
+                  <span>Open Compliance Page</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Page Card 5: Content Hub -->
+            <a href="content-hub.html" class="page-gateway-card">
+              <div class="page-gateway-media">
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=80" alt="Content Hub" width="700" height="394" loading="lazy" />
+                <span class="page-gateway-badge">PAGE 05 &bull; CONTENT HUB</span>
+              </div>
+              <div class="page-gateway-body">
+                <h3>Content Hub</h3>
+                <p>Curriculum framework guides (UK, US, IB, IPC), Pearson ELL assessment benchmarks, cross-border freight corridors, and Cambodia tax compliance insights.</p>
+                <span class="page-gateway-cta">
+                  <span>Open Content Hub</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Page Card 6: Contact -->
+            <a href="contact.html" class="page-gateway-card">
+              <div class="page-gateway-media">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=80" alt="Contact Headquarters" width="700" height="394" loading="lazy" />
+                <span class="page-gateway-badge">PAGE 06 &bull; CONTACT</span>
+              </div>
+              <div class="page-gateway-body">
+                <h3>Contact Headquarters</h3>
+                <p>Sen Sok headquarters address, interactive Google Maps location, direct division contact directory, and online corporate inquiry desk.</p>
+                <span class="page-gateway-cta">
+                  <span>Open Contact Page</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global Corporate Footer -->
+    <footer class="group-footer">
+      <div class="footer-inner">
+        <div class="footer-brand-col">
+          <div class="footer-brand">
+            <img src="CompanyLogo.png" alt="S4S Group Corporate Logo" class="footer-logo" width="48" height="48" loading="lazy" />
+            <div>
+              <span class="brand-title">S4S GROUP</span>
+              <p class="brand-sub">Global Resources, National Impact</p>
+            </div>
+          </div>
+          <p class="footer-desc">
+            A premier group of businesses operating an integrated ecosystem of specialized commercial business units.
           </p>
-          <div class="social-row" aria-label="Social media links">
-            <a href="#contact" aria-label="Facebook">f</a>
-            <a href="#contact" aria-label="Telegram">t</a>
-            <a href="#contact" aria-label="LinkedIn">in</a>
+          <div class="footer-hq-note">
+            5811 Global House Lot Bay 09 (Block-B), 92 Street, Bayap Village, Sangkat Phnom Penh Thmey, Khan Sen Sok, Phnom Penh, Cambodia.
           </div>
         </div>
 
-        <div>
-          <h2>Quick Links</h2>
-          <a href="#about">About Us</a>
-          <a href="#partners">Partners</a>
-          <a href="#customers">Customers</a>
-          <a href="#news">News</a>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="business-portfolio.html">Business Portfolio</a></li>
+            <li><a href="partners.html">Partners &amp; Alliances</a></li>
+            <li><a href="compliance.html">Compliance &amp; Legal</a></li>
+            <li><a href="content-hub.html">Content Hub</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
 
-        <div>
-          <h2>Solutions</h2>
-          <a href="#solutions">Educational Books</a>
-          <a href="#solutions">Digital Learning</a>
-          <a href="#solutions">Assessment Support</a>
-          <a href="#solutions">Training Services</a>
+        <div class="footer-col">
+          <h4>Business Units</h4>
+          <ul class="footer-links">
+            <li><a href="educational-sourcing.html">&bull; S4S Supply Chain Management</a></li>
+            <li><a href="https://www.s2globallogistics.com/" target="_blank" rel="noopener noreferrer">&bull; S2 Global Logistics Co., Ltd.</a></li>
+            <li><a href="https://akphiwatt.com/" target="_blank" rel="noopener noreferrer" style="white-space: nowrap;">&bull; Akphiwatt Rental Solutions</a></li>
+            <li><a href="https://anukwat.com/" target="_blank" rel="noopener noreferrer">&bull; Anukwat Tax Agent Co., Ltd.</a></li>
+            <li><a href="index.html">&bull; S4S Visa &amp; Translation Services</a></li>
+          </ul>
         </div>
 
-        <div>
-          <h2>Contact</h2>
-          <p>Phnom Penh, Cambodia</p>
-          <p>+855 93 755 800</p>
-          <p>info@s4scambodia.com</p>
-          <p>Mon - Fri, 8:00 AM - 5:30 PM</p>
+        <div class="footer-col">
+          <h4>Direct Contact</h4>
+          <div class="footer-contact-items">
+            <p><strong>Hotlines:</strong> +855 11 997 897 / +855 93 755 800</p>
+            <p><strong>Email:</strong> info@s4scambodia.com</p>
+            <p><strong>Headquarters:</strong> Sen Sok, Phnom Penh</p>
+          </div>
+          <div class="footer-social-row">
+            <a href="https://facebook.com/s4scambodia" target="_blank" rel="noopener noreferrer" aria-label="S4S Facebook">
+              <img src="assets/Social Medias/facebook.png" alt="Facebook" width="30" height="30" loading="lazy" />
+            </a>
+            <a href="https://t.me/S4SCambodia" target="_blank" rel="noopener noreferrer" aria-label="S4S Telegram">
+              <img src="assets/Social Medias/telegram.png" alt="Telegram" width="30" height="30" loading="lazy" />
+            </a>
+            <a href="https://www.tiktok.com/@s4scambodia" target="_blank" rel="noopener noreferrer" aria-label="S4S TikTok">
+              <img src="assets/Social Medias/tiktok.png" alt="TikTok" width="30" height="30" loading="lazy" />
+            </a>
+          </div>
         </div>
       </div>
+
       <div class="footer-bottom">
-        <span>Copyright 2026 S4S CAMBODIA. All rights reserved.</span>
-        <span><a href="#privacy">Privacy Policy</a> &middot; <a href="#terms">Terms of Service</a></span>
+        <div>&copy; 2026 S4S Group. All rights reserved.</div>
+        <div class="footer-legal-badges">
+          <span>Global Resources, National Impact &bull; Kingdom of Cambodia</span>
+        </div>
       </div>
     </footer>
 
-    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTopBtn" type="button" aria-label="Back to top of page">&uarr;</button>
 
-    <div class="modal" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Gallery preview">
-      <button class="modal-close" id="modalClose" type="button" aria-label="Close preview">&times;</button>
-      <div class="modal-card" id="modalContent"></div>
-    </div>
-
-    <script src="script.js?v=14"></script>
+    <script src="group.js?v=4.0"></script>
   </body>
 </html>

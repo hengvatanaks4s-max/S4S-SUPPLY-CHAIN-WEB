@@ -414,12 +414,12 @@ const partners = [
     logo: "assets/logos/Partners/Efuture.png",
   },
   {
-    name: "Collins",
+    name: "HarperCollins Publishers",
     category: "Publishers",
     desc: "Education publishing, English resources, dictionaries, and classroom support materials.",
     website: "https://collins.co.uk/",
-    logo: "assets/logos/Partners/Collins.jpg",
-    logoSize: "featured-square",
+    logo: "assets/logos/Partners/collins.png",
+    nameText: "Harper Collins<br />Publishers",
   },
   {
     name: "McGraw Hill Education",
@@ -1247,19 +1247,32 @@ function renderContact() {
               <h2>Company Information</h2>
               ${[
                 ["AD", "Address", "Street 123, Phnom Penh, Cambodia"],
-                ["PH", "Phone", "+855 12 345 678"],
+                ["PH", "Phone", "+855 12 275 265"],
                 ["EM", "Email", "info@s4scambodia.com"],
-                ["TG", "Telegram", "@s4scambodia"],
-                ["FB", "Facebook", "facebook.com/s4scambodia"],
+                ["<img src='assets/Social Medias/telegram.png' alt='Telegram' />", "Telegram", '<a href="https://t.me/S4SCambodia" target="_blank" rel="noopener noreferrer">https://t.me/S4SCambodia</a>'],
+                ["<img src='assets/Social Medias/facebook.png' alt='Facebook' />", "Facebook", '<a href="https://facebook.com/s4scambodia" target="_blank" rel="noopener noreferrer">facebook.com/s4scambodia</a>'],
                 ["HR", "Working Hours", "Monday - Friday, 8:00 AM - 5:30 PM"],
               ]
-                .map(([icon, title, text]) => `<div class="info-line"><div class="icon">${icon}</div><div><h3>${title}</h3><p>${text}</p></div></div>`)
+                .map(([icon, title, text]) => `<div class="info-line"><div class="icon ${icon.includes("<img") ? "has-img" : ""}">${icon}</div><div><h3>${title}</h3><p>${text}</p></div></div>`)
                 .join("")}
               <div class="actions">
-                <a class="button small" href="tel:+85512345678">Call Now</a>
+                <a class="button small" href="tel:+85512275265">Call Now</a>
                 <a class="button small outline" href="mailto:info@s4scambodia.com">Email Us</a>
               </div>
-              <div class="map">Google Maps Placeholder<br />Phnom Penh, Cambodia</div>
+              <div class="map">
+                <iframe
+                  src="https://maps.google.com/maps?q=S4S%20SUPPLY%20CHAIN%20MANAGEMENT%20CO.%2C%20LTD%2C%20Phnom%20Penh&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="260"
+                  style="border:0;"
+                  allowfullscreen=""
+                  loading="lazy"
+                  title="S4S Supply Chain Management Google Maps Location"
+                ></iframe>
+                <a class="map-direct-link" href="https://maps.app.goo.gl/o2EkmVRcqVTz7BCE7" target="_blank" rel="noopener noreferrer">
+                  📍 Open location in Google Maps ↗
+                </a>
+              </div>
             </article>
           </aside>
         </div>
