@@ -1510,6 +1510,7 @@ a.metric-item:hover .metric-label {
 
 .contact-info-card,
 .contact-form-card {
+  min-width: 0;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
@@ -1543,6 +1544,8 @@ a.metric-item:hover .metric-label {
   gap: 12px;
   align-items: flex-start;
 }
+
+.detail-text { min-width: 0; overflow-wrap: anywhere; }
 
 .detail-icon {
   font-size: 1.2rem;
@@ -2053,7 +2056,7 @@ a.metric-item:hover .metric-label {
   }
   .about-grid,
   .contact-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .synergy-flow-grid {
     flex-direction: column;
@@ -2358,18 +2361,19 @@ a.metric-item:hover .metric-label {
   }
 
   .partner-logo-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px 16px;
   }
 
   .partner-logo-tile {
+    min-width: 0;
     min-height: 68px;
     padding: 4px;
   }
 
   .partner-logo-tile img {
     max-height: 50px;
-    max-width: 135px;
+    max-width: 100%;
   }
 }
 
@@ -2613,7 +2617,7 @@ a.metric-item:hover .metric-label {
 /* Minimal Rows of Patent Pictures */
 .patent-photo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
 
@@ -2973,7 +2977,7 @@ a.metric-item:hover .metric-label {
 /* ================= 16. MULTI-PAGE GATEWAY CARDS (HOMEPAGE HUB) ================= */
 .pages-gateway-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 24px;
   margin-top: 32px;
 }
@@ -4503,9 +4507,9 @@ a.metric-item:hover .metric-label {
 .hub-gallery-section { background: #fff; min-height: 420px; }
 .hub-gallery-header { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 30px; }
 .hub-gallery-header .section-desc { margin-top: 8px; }
-.hub-gallery-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.hub-gallery-controls label { font-size: .8rem; font-weight: 700; }
-.hub-gallery-controls select { appearance: auto; border: 1px solid #d4d4d8; background: #fff; color: #111; padding: 10px 12px; font: inherit; font-size: .84rem; border-radius: 4px; }
+.hub-gallery-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.hub-gallery-controls label { display: block; margin-bottom: 5px; font-size: .8rem; font-weight: 700; }
+.hub-gallery-controls select { width: 100%; appearance: auto; border: 1px solid #d4d4d8; background: #fff; color: #111; padding: 10px 12px; font: inherit; font-size: .84rem; border-radius: 4px; }
 .hub-photo-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
 .hub-photo-card { border: 1px solid #e4e4e7; background: #fff; overflow: hidden; }
 .hub-photo-card button { width: 100%; display: block; border: 0; background: #f4f4f5; cursor: pointer; padding: 0; }
@@ -4522,4 +4526,5 @@ a.metric-item:hover .metric-label {
 .hub-photo-dialog p { margin: 12px 0 0; font-weight: 700; }
 .hub-photo-close { display: block; margin-left: auto; border: 0; background: #111; color: #fff; font-size: 1.3rem; cursor: pointer; width: 35px; height: 35px; }
 @media(max-width:850px){.hub-gallery-header{align-items:start;flex-direction:column}.hub-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.hub-photo-grid{grid-template-columns:1fr}.hub-gallery-controls{width:100%}.hub-gallery-controls select{flex:1;min-width:130px}}
+@media(max-width:560px){.hub-photo-grid{grid-template-columns:1fr}.hub-gallery-controls{width:100%}}
+@media(max-width:580px){.inquiry-submit span{font-size:.875rem;white-space:nowrap}}
