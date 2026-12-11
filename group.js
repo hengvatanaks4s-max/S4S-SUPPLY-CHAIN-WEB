@@ -303,6 +303,7 @@ document.addEventListener('DOMContentLoaded', () => {
     for (let i = 0; i < select.options.length; i++) {
       if (select.options[i].value.toLowerCase().includes(divisionName.toLowerCase())) {
         select.selectedIndex = i;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
         break;
       }
     }
