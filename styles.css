@@ -2819,3 +2819,265 @@ h1 {
     min-height: 0;
   }
 }
+
+@media (max-width: 640px) {
+  .section,
+  .hero,
+  .page-hero {
+    padding-block: 32px;
+  }
+
+  .banner-slide {
+    min-height: clamp(255px, 66vw, 360px);
+    border-width: 4px;
+    border-radius: 20px;
+  }
+
+  .banner-slide::after {
+    inset: 9px;
+    border-radius: 14px;
+  }
+
+  .banner-copy {
+    inset: 6% auto 10% 7%;
+    width: 54%;
+    justify-content: center;
+  }
+
+  .banner-copy p {
+    font-size: 0.67rem;
+    padding: 3px 6px;
+    margin-bottom: 6px;
+  }
+
+  .banner-copy h1 {
+    font-size: clamp(1.15rem, 5.4vw, 2.1rem);
+    max-width: 100%;
+    line-height: 1.02;
+    overflow-wrap: anywhere;
+    text-shadow: none;
+  }
+
+  .banner-copy h2 {
+    font-size: 0.75rem;
+    max-width: 100%;
+    margin-bottom: 8px;
+    padding: 3px 5px;
+  }
+
+  .banner-copy .button {
+    min-height: 40px;
+    width: auto;
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+
+  .banner-partner-logo {
+    width: 76px;
+    max-height: 32px;
+    padding: 4px 6px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+  }
+
+  .banner-products {
+    inset: 23% 12% auto auto;
+    width: 26%;
+    height: 53%;
+  }
+
+  .banner-book {
+    width: clamp(30px, 9vw, 60px);
+    height: clamp(48px, 14vw, 90px);
+    padding: 5px 3px;
+    border-radius: 4px 8px 8px 4px;
+  }
+
+  .banner-book strong {
+    font-size: 0.45rem;
+    overflow-wrap: anywhere;
+  }
+
+  .banner-book em {
+    font-size: 0.85rem;
+  }
+
+  .banner-arrow {
+    width: 40px;
+    height: 44px;
+  }
+
+  .banner-arrow.prev {
+    left: 0;
+  }
+
+  .banner-arrow.next {
+    right: 0;
+  }
+
+  .section-head {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .section-head h2,
+  .split-copy h2 {
+    font-size: clamp(1.35rem, 5vw, 1.8rem);
+  }
+
+  .grid.two,
+  .grid.three,
+  .grid.four,
+  .book-grid,
+  .product-choice-grid,
+  .image-grid,
+  .action-grid,
+  .audience-grid,
+  .footer-grid,
+  .form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .logo-grid,
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .card,
+  .image-card .body,
+  .logo-card,
+  .stat {
+    padding: 10px;
+    overflow-wrap: anywhere;
+  }
+
+  .card h3,
+  .image-card h3 {
+    font-size: 0.95rem;
+    line-height: 1.25;
+  }
+
+  .card p,
+  .image-card p,
+  .stat span,
+  .action-card p,
+  .audience-card p {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+
+  .stat strong {
+    font-size: 1.1rem;
+  }
+
+  .book-card,
+  .product-choice-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    min-height: 0;
+  }
+
+  .product-choice-card h2 {
+    font-size: 1.25rem;
+  }
+
+  .product-choice-icon,
+  .test-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+  }
+
+  .image-card img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  .action-card {
+    padding: 10px;
+    overflow-wrap: anywhere;
+  }
+
+  .action-panel,
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .action-panel {
+    padding: 14px;
+    border-radius: 20px;
+  }
+
+  .action-title {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .action-title h2 {
+    font-size: 1.5rem;
+  }
+
+  .partner-card .logo-combo {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .partner-card .logo-combo .logo-combo-image {
+    max-width: 45px;
+    max-height: 45px;
+  }
+
+  .partner-card .logo-combo-name {
+    text-align: center;
+    font-size: 0.74rem;
+  }
+
+  .audience-card div {
+    padding: 10px;
+  }
+
+  .audience-card h3 {
+    font-size: 1rem;
+  }
+
+  .footer {
+    padding-block: 24px 14px;
+  }
+
+  .footer-grid {
+    gap: 16px 10px;
+  }
+
+  .footer-grid > :first-child,
+  .footer-grid > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-grid > :first-child > p {
+    display: none;
+  }
+
+  .footer-grid h2 {
+    margin-bottom: 6px;
+  }
+
+  .footer-grid a,
+  .footer-grid p {
+    font-size: 0.8rem;
+  }
+
+  .footer-grid a {
+    margin-bottom: 5px;
+  }
+
+  .footer-bottom {
+    margin-top: 16px;
+    padding-top: 10px;
+    gap: 4px;
+    font-size: 0.75rem;
+  }
+}
