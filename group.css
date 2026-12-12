@@ -4540,8 +4540,7 @@ a.metric-item:hover .metric-label {
   }
 }
 
-/* Keep card collections in rows on phones. The next card remains visible as a
-   cue that the row can be swiped, while the page itself stays viewport-wide. */
+/* Compact two-column card grids retain the desktop layout on phone screens. */
 @media (max-width: 640px) {
   .pages-gateway-grid,
   .portfolio-matrix-grid,
@@ -4554,18 +4553,11 @@ a.metric-item:hover .metric-label {
   .publishers-detailed-grid,
   .schools-detailed-grid {
     display: grid;
-    grid-template-columns: none;
-    grid-auto-flow: column;
-    grid-auto-columns: min(78vw, 310px);
-    gap: 16px;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: 2px;
-    -webkit-overflow-scrolling: touch;
-    padding: 2px 2px 14px;
-    scrollbar-width: thin;
-    scrollbar-color: var(--brand-yellow) #e4e4e7;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row;
+    gap: 10px;
+    overflow: visible;
+    padding: 0;
   }
 
   .pages-gateway-grid > *,
@@ -4579,12 +4571,194 @@ a.metric-item:hover .metric-label {
   .publishers-detailed-grid > *,
   .schools-detailed-grid > * {
     min-width: 0;
-    scroll-snap-align: start;
   }
 
   .portfolio-division-card.card-centered-last {
     grid-column: auto;
-    width: auto;
+    width: 100%;
+  }
+
+  .pages-gateway-grid {
+    margin-top: 20px;
+  }
+
+  .page-gateway-badge {
+    top: 6px;
+    left: 6px;
+    max-width: calc(100% - 12px);
+    padding: 3px 5px;
+    font-size: 0.52rem;
+    letter-spacing: 0;
+  }
+
+  .page-gateway-body {
+    padding: 11px;
+  }
+
+  .page-gateway-body h3 {
+    font-size: 0.9rem;
+    line-height: 1.25;
+  }
+
+  .page-gateway-body p {
+    font-size: 0.72rem;
+    line-height: 1.35;
+    margin-bottom: 8px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+
+  .page-gateway-cta {
+    gap: 4px;
+    padding-top: 8px;
+    font-size: 0.68rem;
+    line-height: 1.3;
+  }
+
+  .page-gateway-cta svg {
+    flex-shrink: 0;
+  }
+
+  .portfolio-division-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    min-height: 170px;
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .portfolio-division-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 9px;
+  }
+
+  .portfolio-division-title {
+    font-size: 0.82rem;
+    line-height: 1.25;
+  }
+
+  .portfolio-division-entity {
+    font-size: 0.64rem;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .portfolio-division-link-tag {
+    font-size: 0.65rem;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-transform: none;
+    overflow-wrap: anywhere;
+  }
+
+  .portfolio-division-action {
+    position: absolute;
+    top: 13px;
+    right: 10px;
+  }
+
+  .division-contact-card {
+    padding: 12px;
+  }
+
+  .division-contact-card h3 {
+    font-size: 0.84rem;
+    line-height: 1.3;
+  }
+
+  .division-contact-card .badge-mini {
+    font-size: 0.6rem;
+    margin-bottom: 6px;
+  }
+
+  .division-contact-card p {
+    font-size: 0.7rem;
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+  }
+
+  .division-contact-card .card-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .division-contact-card a {
+    font-size: 0.7rem;
+  }
+
+  .division-contact-card .prefill-inquiry {
+    font-size: 0.72rem;
+  }
+
+  .service-pillar-box {
+    gap: 7px;
+    padding: 10px;
+  }
+
+  .pillar-badge-num {
+    width: 25px;
+    height: 25px;
+    font-size: 0.78rem;
+  }
+
+  .pillar-label {
+    font-size: 0.75rem;
+  }
+
+  .purpose-card {
+    padding: 14px 10px;
+  }
+
+  .purpose-card-header {
+    gap: 8px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  .purpose-icon-wrap {
+    display: none;
+  }
+
+  .purpose-kicker {
+    font-size: 0.56rem;
+  }
+
+  .purpose-title {
+    font-size: 0.9rem;
+  }
+
+  .purpose-quote {
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+
+  .milestone-step-card {
+    padding: 13px 8px;
+  }
+
+  .milestone-company {
+    font-size: 0.68rem;
+  }
+
+  .hub-photo-card-body {
+    padding: 10px;
+  }
+
+  .hub-photo-card h3 {
+    font-size: 0.82rem;
+  }
+
+  .publisher-card,
+  .school-card {
+    padding: 12px;
   }
 
   .metrics-grid {
