@@ -4528,3 +4528,89 @@ a.metric-item:hover .metric-label {
 @media(max-width:850px){.hub-gallery-header{align-items:start;flex-direction:column}.hub-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.hub-photo-grid{grid-template-columns:1fr}.hub-gallery-controls{width:100%}}
 @media(max-width:580px){.inquiry-submit span{font-size:.875rem;white-space:nowrap}}
+
+@media (min-width: 641px) and (max-width: 960px) {
+  .portfolio-matrix-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-division-card.card-centered-last {
+    width: calc(50% - 10px);
+    margin: 0 auto;
+  }
+}
+
+/* Keep card collections in rows on phones. The next card remains visible as a
+   cue that the row can be swiped, while the page itself stays viewport-wide. */
+@media (max-width: 640px) {
+  .pages-gateway-grid,
+  .portfolio-matrix-grid,
+  .division-contacts-grid,
+  .patent-photo-grid,
+  .hub-photo-grid,
+  .services-six-grid,
+  .vision-mission-grid,
+  .milestones-grid,
+  .publishers-detailed-grid,
+  .schools-detailed-grid {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(78vw, 310px);
+    gap: 16px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 2px;
+    -webkit-overflow-scrolling: touch;
+    padding: 2px 2px 14px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--brand-yellow) #e4e4e7;
+  }
+
+  .pages-gateway-grid > *,
+  .portfolio-matrix-grid > *,
+  .division-contacts-grid > *,
+  .patent-photo-grid > *,
+  .hub-photo-grid > *,
+  .services-six-grid > *,
+  .vision-mission-grid > *,
+  .milestones-grid > *,
+  .publishers-detailed-grid > *,
+  .schools-detailed-grid > * {
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .portfolio-division-card.card-centered-last {
+    grid-column: auto;
+    width: auto;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .metric-item,
+  .metric-item:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 10px 6px;
+  }
+
+  .metric-item:nth-child(odd) {
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .metric-item:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+
+  .metric-number {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+
+  .metric-label {
+    font-size: 0.72rem;
+  }
+}
